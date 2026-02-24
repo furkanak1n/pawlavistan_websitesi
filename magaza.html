@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlavistan – Mağaza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="store">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <img src="images/logomuz.png" alt="Pawlavistan">
+    <span>PAWLAVISTAN</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+    <a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i> Aşı Takvimi</a>
+    <a href="randevu.html"><i class="fa-solid fa-calendar-check"></i> Randevu</a>
+    <a href="magaza.html" class="active"><i class="fa-solid fa-store"></i> Mağaza</a>
+    <a href="profil.html"><i class="fa-solid fa-user"></i> Profil</a>
+  </nav>
+</aside>
+
+<div class="main-content">
+  <header class="top-header">
+    <div class="mobile-logo">
+      <img src="images/logomuz.png" alt="Pawlavistan">
+      <span>PAWLAVISTAN</span>
+    </div>
+    <h1>Mağaza</h1>
+    <div class="header-actions">
+      <button class="cart-btn" id="cart-open-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Sepet</span>
+        <span class="cart-badge" id="cart-badge-top"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-content">
+
+    <!-- Search -->
+    <div class="search-bar mb-4">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="product-search" placeholder="Ürün ara...">
+    </div>
+
+    <!-- Category Filters -->
+    <div id="category-filters" class="category-filters"></div>
+
+    <!-- Products Grid -->
+    <div id="products-grid" class="products-grid"></div>
+
+  </main>
+</div>
+
+<!-- Cart Modal -->
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-panel">
+    <div class="cart-panel-header">
+      <h2><i class="fa-solid fa-cart-shopping" style="margin-right:8px;"></i> Sepetim</h2>
+      <button class="close-cart" id="cart-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Toplam</span>
+        <span id="cart-total-price">0,00 ₺</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">
+        <i class="fa-solid fa-credit-card"></i> Ödemeye Geç
+      </button>
+    </div>
+  </div>
+</div>
+
+<nav class="bottom-nav">
+  <ul>
+    <li><a href="index.html"><i class="fa-solid fa-house"></i><span>Ana Sayfa</span></a></li>
+    <li><a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i><span>Aşı</span></a></li>
+    <li><a href="randevu.html"><i class="fa-solid fa-calendar-check"></i><span>Randevu</span></a></li>
+    <li><a href="magaza.html" class="active"><i class="fa-solid fa-store"></i><span>Mağaza</span></a></li>
+    <li><a href="profil.html"><i class="fa-solid fa-user"></i><span>Profil</span></a></li>
+  </ul>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>

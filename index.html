@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlavistan – Ana Sayfa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<!-- SIDEBAR (desktop) -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <img src="images/logomuz.png" alt="Pawlavistan">
+    <span>PAWLAVISTAN</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+    <a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i> Aşı Takvimi</a>
+    <a href="randevu.html"><i class="fa-solid fa-calendar-check"></i> Randevu</a>
+    <a href="magaza.html"><i class="fa-solid fa-store"></i> Mağaza</a>
+    <a href="profil.html"><i class="fa-solid fa-user"></i> Profil</a>
+  </nav>
+</aside>
+
+<!-- MAIN -->
+<div class="main-content">
+  <!-- TOP HEADER -->
+  <header class="top-header">
+    <div class="mobile-logo">
+      <img src="images/logomuz.png" alt="Pawlavistan">
+      <span>PAWLAVISTAN</span>
+    </div>
+    <h1>Ana Sayfa</h1>
+    <div class="header-actions">
+      <a href="magaza.html" class="cart-btn" id="cart-open-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-badge" id="cart-badge-top"></span>
+      </a>
+    </div>
+  </header>
+
+  <!-- PAGE CONTENT -->
+  <main class="page-content">
+
+    <!-- Hero Card -->
+    <div class="hero-card">
+      <h2>Merhaba, Evcil Hayvan Severi! 👋</h2>
+      <p>Tüm hayvan bakım ihtiyaçlarınız tek bir yerde.</p>
+    </div>
+
+    <!-- Quick Access Grid -->
+    <div class="section-title"><i class="fa-solid fa-bolt"></i> Hızlı Erişim</div>
+    <div class="quick-grid mb-6">
+      <a href="asi-takvimi.html" class="quick-card">
+        <div class="icon-circle" style="background:rgba(47,94,79,0.10);">
+          <i class="fa-solid fa-syringe" style="color:var(--primary);"></i>
+        </div>
+        <h3>Aşı Takvimi</h3>
+        <p>Aşı hatırlatıcıları ve takvim</p>
+      </a>
+      <a href="randevu.html" class="quick-card">
+        <div class="icon-circle" style="background:rgba(230,164,65,0.12);">
+          <i class="fa-solid fa-calendar-check" style="color:var(--accent);"></i>
+        </div>
+        <h3>Randevu Al</h3>
+        <p>Veterinere online randevu</p>
+      </a>
+      <a href="magaza.html" class="quick-card">
+        <div class="icon-circle" style="background:rgba(47,94,79,0.10);">
+          <i class="fa-solid fa-store" style="color:var(--primary);"></i>
+        </div>
+        <h3>Mağaza</h3>
+        <p>Mama, oyuncak ve aksesuar</p>
+      </a>
+      <a href="profil.html" class="quick-card">
+        <div class="icon-circle" style="background:rgba(229,57,53,0.08);">
+          <i class="fa-solid fa-paw" style="color:#e53935;"></i>
+        </div>
+        <h3>Evcil Hayvanlarım</h3>
+        <p>Profil ve hayvan bilgileri</p>
+      </a>
+    </div>
+
+    <!-- Stats Card -->
+    <div class="section-title"><i class="fa-solid fa-chart-simple"></i> Bu Ay</div>
+    <div class="card mb-6">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Evcil Hayvan</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Yaklaşan Aşı</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Randevu</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Upcoming Vaccines Mini List -->
+    <div class="section-title"><i class="fa-solid fa-bell"></i> Yaklaşan Hatırlatıcılar</div>
+    <div class="vaccine-list">
+      <div class="vaccine-item">
+        <div class="vaccine-dot important"></div>
+        <div>
+          <div class="v-title">Gençlik Hastalığı Aşısı</div>
+          <div class="v-date">10 Şubat · Duman</div>
+        </div>
+        <span class="v-badge important">Önemli</span>
+      </div>
+      <div class="vaccine-item">
+        <div class="vaccine-dot normal"></div>
+        <div>
+          <div class="v-title">Kuduz Aşısı</div>
+          <div class="v-date">16 Şubat · Alex</div>
+        </div>
+        <span class="v-badge normal">Normal</span>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- BOTTOM NAV (mobile) -->
+<nav class="bottom-nav">
+  <ul>
+    <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i><span>Ana Sayfa</span></a></li>
+    <li><a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i><span>Aşı</span></a></li>
+    <li><a href="randevu.html"><i class="fa-solid fa-calendar-check"></i><span>Randevu</span></a></li>
+    <li><a href="magaza.html"><i class="fa-solid fa-store"></i><span>Mağaza</span></a></li>
+    <li><a href="profil.html"><i class="fa-solid fa-user"></i><span>Profil</span></a></li>
+  </ul>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>

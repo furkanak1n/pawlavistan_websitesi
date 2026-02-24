@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlavistan – Randevu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="appointment">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <img src="images/logomuz.png" alt="Pawlavistan">
+    <span>PAWLAVISTAN</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+    <a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i> Aşı Takvimi</a>
+    <a href="randevu.html" class="active"><i class="fa-solid fa-calendar-check"></i> Randevu</a>
+    <a href="magaza.html"><i class="fa-solid fa-store"></i> Mağaza</a>
+    <a href="profil.html"><i class="fa-solid fa-user"></i> Profil</a>
+  </nav>
+</aside>
+
+<div class="main-content">
+  <header class="top-header">
+    <div class="mobile-logo">
+      <img src="images/logomuz.png" alt="Pawlavistan">
+      <span>PAWLAVISTAN</span>
+    </div>
+    <h1>Randevu Al</h1>
+    <div class="header-actions"></div>
+  </header>
+
+  <main class="page-content">
+
+    <!-- Calendar -->
+    <div class="section-title"><i class="fa-solid fa-calendar-days"></i> Tarih Seçin</div>
+    <div class="calendar-wrap mb-6">
+      <div class="cal-header">
+        <button class="cal-nav-btn" id="appt-prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <h3 id="appt-cal-title">Yükleniyor...</h3>
+        <button class="cal-nav-btn" id="appt-next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="cal-grid">
+        <div class="cal-days-header">
+          <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>
+        </div>
+        <div class="cal-days" id="appt-cal-grid"></div>
+      </div>
+    </div>
+
+    <!-- Slots -->
+    <div id="slots-section" class="hidden">
+      <div class="section-title"><i class="fa-solid fa-clock"></i> Saat Seçin</div>
+      <div id="slots-grid" class="slots-grid mb-6"></div>
+    </div>
+
+    <!-- Vets -->
+    <div class="section-title"><i class="fa-solid fa-user-doctor"></i> Veteriner Seçin</div>
+    <div id="vet-list" class="vet-list"></div>
+
+    <!-- Book Button -->
+    <button id="book-btn" class="book-btn" disabled>
+      <i class="fa-solid fa-calendar-check"></i> Randevu Al
+    </button>
+
+  </main>
+</div>
+
+<nav class="bottom-nav">
+  <ul>
+    <li><a href="index.html"><i class="fa-solid fa-house"></i><span>Ana Sayfa</span></a></li>
+    <li><a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i><span>Aşı</span></a></li>
+    <li><a href="randevu.html" class="active"><i class="fa-solid fa-calendar-check"></i><span>Randevu</span></a></li>
+    <li><a href="magaza.html"><i class="fa-solid fa-store"></i><span>Mağaza</span></a></li>
+    <li><a href="profil.html"><i class="fa-solid fa-user"></i><span>Profil</span></a></li>
+  </ul>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>

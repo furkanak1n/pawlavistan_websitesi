@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlavistan – Profil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="profile">
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <img src="images/logomuz.png" alt="Pawlavistan">
+    <span>PAWLAVISTAN</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a>
+    <a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i> Aşı Takvimi</a>
+    <a href="randevu.html"><i class="fa-solid fa-calendar-check"></i> Randevu</a>
+    <a href="magaza.html"><i class="fa-solid fa-store"></i> Mağaza</a>
+    <a href="profil.html" class="active"><i class="fa-solid fa-user"></i> Profil</a>
+  </nav>
+</aside>
+
+<div class="main-content">
+  <header class="top-header">
+    <div class="mobile-logo">
+      <img src="images/logomuz.png" alt="Pawlavistan">
+      <span>PAWLAVISTAN</span>
+    </div>
+    <h1>Profil</h1>
+    <div class="header-actions"></div>
+  </header>
+
+  <main class="page-content">
+
+    <!-- Profile Header -->
+    <div class="profile-header mb-6">
+      <div class="avatar-circle">
+        <i class="fa-solid fa-user"></i>
+      </div>
+      <div>
+        <h2>Evcil Hayvan Severi</h2>
+        <p>kullanici@pawlavistan.com</p>
+      </div>
+    </div>
+
+    <!-- Pets -->
+    <div class="section-title mb-4"><i class="fa-solid fa-paw"></i> Evcil Hayvanlarım</div>
+    <div class="pets-list mb-6">
+      <div class="pet-row">
+        <img src="images/kedifoto.png" alt="Duman">
+        <div>
+          <div class="pet-name">Duman</div>
+          <div class="pet-type">Kedi</div>
+        </div>
+        <span class="pet-badge">Kedi</span>
+      </div>
+      <div class="pet-row">
+        <img src="images/alexfoto.png" alt="Alex">
+        <div>
+          <div class="pet-name">Alex</div>
+          <div class="pet-type">Köpek</div>
+        </div>
+        <span class="pet-badge">Köpek</span>
+      </div>
+      <div class="pet-row">
+        <img src="images/parsfoto.png" alt="Pars">
+        <div>
+          <div class="pet-name">Pars</div>
+          <div class="pet-type">Kedi</div>
+        </div>
+        <span class="pet-badge">Kedi</span>
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="section-title mb-4"><i class="fa-solid fa-gear"></i> Ayarlar</div>
+    <div class="settings-list">
+      <div class="settings-item" onclick="showSnackbar('Bildirim ayarları yakında!')">
+        <i class="fa-solid fa-bell"></i>
+        <span>Bildirimler</span>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+      </div>
+      <div class="settings-item" onclick="showSnackbar('Sipariş geçmişi yakında!')">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span>Sipariş Geçmişi</span>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+      </div>
+      <div class="settings-item" onclick="showSnackbar('Yardım sayfası yakında!')">
+        <i class="fa-solid fa-circle-question"></i>
+        <span>Yardım ve Destek</span>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+      </div>
+      <div class="settings-item" onclick="showSnackbar('Gizlilik politikası yakında!')">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Gizlilik Politikası</span>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+      </div>
+      <div class="settings-item danger" onclick="showSnackbar('Çıkış yapıldı (demo)')">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Çıkış Yap</span>
+        <i class="fa-solid fa-chevron-right arrow"></i>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<nav class="bottom-nav">
+  <ul>
+    <li><a href="index.html"><i class="fa-solid fa-house"></i><span>Ana Sayfa</span></a></li>
+    <li><a href="asi-takvimi.html"><i class="fa-solid fa-syringe"></i><span>Aşı</span></a></li>
+    <li><a href="randevu.html"><i class="fa-solid fa-calendar-check"></i><span>Randevu</span></a></li>
+    <li><a href="magaza.html"><i class="fa-solid fa-store"></i><span>Mağaza</span></a></li>
+    <li><a href="profil.html" class="active"><i class="fa-solid fa-user"></i><span>Profil</span></a></li>
+  </ul>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
